@@ -1,5 +1,5 @@
 {
-  "startedAt": "2026-11-28T09:00:13+09:00",
+  "startedAt": "2026-11-29T07:28:42+09:00",
   "dryRun": false,
   "startDate": "2026-01-01",
   "sources": {
@@ -31,16 +31,18 @@
       "error": null
     },
     "samsung-newsroom": {
-      "pages": 1,
-      "items": 20,
+      "pages": 0,
+      "items": 0,
       "new": 0,
       "skippedByCategory": 0,
       "older": 0,
-      "stoppedBy": "reached known articles",
-      "error": null
+      "stoppedBy": "",
+      "error": "page 1: HTTPError: 403 Client Error: Forbidden for url: https://news.samsungsemiconductor.com/kr/feed/"
     }
   },
-  "errors": {},
+  "errors": {
+    "samsung-newsroom": "page 1: HTTPError: 403 Client Error: Forbidden for url: https://news.samsungsemiconductor.com/kr/feed/"
+  },
   "added": [],
   "queueSize": 0,
   "backfillDone": {
@@ -49,9 +51,9 @@
     "sk-press": true,
     "samsung-newsroom": true
   },
-  "finishedAt": "2026-11-28T09:00:22+09:00",
+  "finishedAt": "2026-11-29T07:28:44+09:00",
   "summary": {
-    "startedAt": "2026-11-28T09:00:22+09:00",
+    "startedAt": "2026-11-29T07:28:44+09:00",
     "backend": null,
     "model": "claude-sonnet-5-5",
     "limit": 10,
