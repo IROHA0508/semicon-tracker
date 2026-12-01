@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-11-25T09:36:07+09:00",
-  "count": 171,
+  "generatedAt": "2026-12-01T15:44:51+09:00",
+  "count": 172,
   "tagsVersion": "2026-10-06",
   "unitsVersion": "2026-10-13",
   "kinds": {
@@ -65,10 +65,21 @@
     {
       "year": "2026",
       "file": "feed/2026.json",
-      "count": 171
+      "count": 172
     }
   ],
   "index": [
+    {
+      "id": "samsung-14435fef8d",
+      "date": "2026-12-01",
+      "published": "2026-12-01T12:00:02+09:00",
+      "company": "samsung",
+      "source": "samsung-newsroom",
+      "kind": "press",
+      "tags": [],
+      "relatedUnits": [],
+      "detail": true
+    },
     {
       "id": "samsung-bc71514ddc",
       "date": "2026-11-24",
