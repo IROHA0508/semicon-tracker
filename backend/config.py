@@ -16,6 +16,7 @@ DETAIL_STATE = STATE_DIR / "details.json"  # long summaries that failed (attempt
 DATA = ROOT / "data"
 NEWS_DIR = DATA / "news"                   # one summarized article = one JSON file
 MANIFEST = DATA / "manifest.json"          # card list for the site, rebuilt after every change
+STATUS = DATA / "status.json"              # when the last run checked the feeds (the site shows it as "확인")
 DETAIL_DIR = DATA / "detail"                # long summary of one article = one JSON file (+ figs/)
 TAGS_FILE = DATA / "tags.json"             # standard tag dictionary (55 tags, 9 groups)
 UNITS_FILE = DATA / "units.json"           # theory units with their standard tags

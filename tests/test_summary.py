@@ -456,3 +456,28 @@ def test_validate_reports_bad_article_files(data):
     assert any("summary" in p for p in problems)
     assert any("originalTitle" in p for p in problems)
     assert any("interview가 배열을 글자로 적은 모양" in p for p in problems)
+
+
+# ---------------------------------------------------------------- status (확인 시각)
+
+
+def test_status_file_keeps_the_check_time_apart_from_the_manifest(data, monkeypatch):
+    monkeypatch.setattr(config, "STATUS", data / "data" / "status.json")
+    store.save_status(NOW)
+    assert json.loads(config.STATUS.read_text(encoding="utf-8")) == {"checkedAt": NOW.isoformat(timespec="seconds")}
+    # a later run with no new cards moves the check time but not manifest.json (it only changes with the cards)
+    publish.build(now=NOW)
+    before = config.MANIFEST.read_text(encoding="utf-8") if config.MANIFEST.exists() else None
+    store.save_status(NOW.replace(day=NOW.day + 1))
+    assert publish.build(now=NOW)["changed"] is False
+    assert (config.MANIFEST.read_text(encoding="utf-8") if config.MANIFEST.exists() else None) == before
+    assert json.loads(config.STATUS.read_text(encoding="utf-8"))["checkedAt"].startswith(f"{NOW.year}-{NOW.month:02d}-{NOW.day + 1:02d}")
+
+
+def test_validate_reports_a_bad_status_file(data, monkeypatch):
+    monkeypatch.setattr(config, "STATUS", data / "data" / "status.json")
+    config.STATUS.parent.mkdir(parents=True, exist_ok=True)
+    config.STATUS.write_text('{"checkedAt": "2026-12-09 06:56"}', encoding="utf-8")   # no time zone
+    assert any("status.json" in p for p in publish.validate())
+    store.save_status(NOW)
+    assert not any("status.json" in p for p in publish.validate())

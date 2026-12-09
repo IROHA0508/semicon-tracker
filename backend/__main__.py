@@ -67,6 +67,7 @@ def main(argv: list[str] | None = None) -> int:
         return 0
     if args.command == "collect":
         print(json.dumps(collect.run(), ensure_ascii=False, indent=2))
+        store.save_status(collect.now_kst())
         return 0
 
     import time
@@ -87,6 +88,7 @@ def main(argv: list[str] | None = None) -> int:
             finder=finder, limit=args.limit if args.command == "details" else None, started=started)
     report["manifest"] = publish.build()
     store.save_report(report)
+    store.save_status(collect.now_kst())
     print(json.dumps(report, ensure_ascii=False, indent=2))
     # Failed sources and articles are retried on the next run, so the command still succeeds and the
     # workflow commits what was done. The workflow then fails on collect errors or an auth error.
