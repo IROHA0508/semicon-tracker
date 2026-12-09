@@ -56,7 +56,7 @@ def test_page_shape():
 def test_reads_existing_data():
     for path in re.findall(r'getJSON\("([^"]+)"\)', INDEX):
         assert (ROOT / path).is_file(), path
-    assert {"data/manifest.json", "data/theory.json", "data/tags.json"} <= set(re.findall(r'getJSON\("([^"]+)"\)', INDEX))
+    assert {"data/manifest.json", "data/theory.json", "data/tags.json", "data/status.json"} <= set(re.findall(r'getJSON\("([^"]+)"\)', INDEX))
 
 
 def test_only_fonts_from_outside():

@@ -52,3 +52,9 @@ def save_queue(queue: dict) -> None:
 
 def save_report(report: dict) -> None:
     _write(config.REPORT_FILE, report)
+
+
+def save_status(checked_at) -> None:
+    """Remember when a run last looked at the feeds. manifest.json only changes when cards change,
+    so this small file is what lets the site tell "nothing new" from "nothing ran"."""
+    _write(config.STATUS, {"checkedAt": checked_at.isoformat(timespec="seconds")})

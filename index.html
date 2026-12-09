@@ -401,7 +401,7 @@ details.alltags .grp b { display: block; font-size: 12px; color: var(--faint); m
 
 <footer class="wrap foot">
   <span>개인 공부용 비공식 요약입니다. 수치와 표현은 각 회사 뉴스룸 원문에서 확인하세요.</span>
-  <span>삼성전자 반도체 뉴스룸과 SK하이닉스 뉴스룸을 하루 한 번(한국 시간 저녁 7시 예약, 보통 밤사이) 확인해 Claude가 한국어로 요약합니다. 기사 본문은 저장하지 않습니다.</span>
+  <span>삼성전자 반도체 뉴스룸과 SK하이닉스 뉴스룸을 하루 한 번(한국 시간 저녁 7시 예약, 실제 시작은 GitHub 사정으로 늦어질 수 있음) 확인해 Claude가 한국어로 요약합니다. 기사 본문은 저장하지 않습니다.</span>
 </footer>
 
 <script>
@@ -1329,8 +1329,9 @@ details.alltags .grp b { display: block; font-size: 12px; color: var(--faint); m
       return r.json();
     });
   }
-  Promise.all([getJSON("data/manifest.json"), getJSON("data/theory.json"), getJSON("data/tags.json")]).then(function (res) {
-    S.manifest = res[0]; S.theory = res[1]; S.tags = res[2];
+  Promise.all([getJSON("data/manifest.json"), getJSON("data/theory.json"), getJSON("data/tags.json"),
+               getJSON("data/status.json").catch(function () { return null; })]).then(function (res) {
+    S.manifest = res[0]; S.theory = res[1]; S.tags = res[2]; S.status = res[3];
     S.items = (S.manifest.index || []).slice().sort(function (a, b) { return a.published < b.published ? 1 : a.published > b.published ? -1 : 0; });
     var floorTitle = {}, floorName = {};
     S.theory.floors.forEach(function (f) { floorTitle[f.floor] = f.title; floorName[f.floor] = f.name; });
@@ -1342,8 +1343,14 @@ details.alltags .grp b { display: block; font-size: 12px; color: var(--faint); m
     var g = S.manifest.generatedAt || "";
     var stamp = document.getElementById("stamp");
     stamp.textContent = "";
-    stamp.appendChild(h("span", { title: "기사 목록을 마지막으로 만든 시각(한국 시간)" }, ["갱신 ", h("b", { text: g ? g.slice(5, 10).replace("-", ".") + " " + g.slice(11, 16) : "—" })]));
+    var c = (S.status && S.status.checkedAt) || "";
+    function stampTime(v) { return v ? v.slice(5, 10).replace("-", ".") + " " + v.slice(11, 16) : "—"; }
+    stamp.appendChild(h("span", { title: "새 기사가 반영돼 기사 목록이 마지막으로 바뀐 시각(한국 시간)" }, ["갱신 ", h("b", { text: stampTime(g) })]));
     stamp.appendChild(document.createElement("br"));
+    if (c) {
+      stamp.appendChild(h("span", { title: "자동 실행이 새 기사가 있는지 마지막으로 확인한 시각(한국 시간). 새 기사가 없으면 갱신 시각은 그대로입니다" }, ["확인 ", h("b", { text: stampTime(c) })]));
+      stamp.appendChild(document.createElement("br"));
+    }
     stamp.appendChild(h("span", { text: "기사 " + S.items.length + " · 단원 " + S.order.length }));
     S.loaded = true;
     route();

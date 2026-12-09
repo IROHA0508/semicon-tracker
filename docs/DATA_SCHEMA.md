@@ -49,6 +49,14 @@
 | `bodyVia` | 본문을 읽은 곳: `feed`(RSS 본문) 또는 `page`(기사 페이지) |
 | `checks` | 점검 기록(있을 때만). `retriedFor`: 다시 쓰게 한 수치, `removed`: 수치가 원문과 안 맞아 지운 문장, `unknownTags`: 표준 태그가 아니라 버린 태그, `style`: 문체 단계 기록(`문체 수정: summary.0`처럼 고친 칸, `문체 수정 거부(이유): 칸`) |
 
+## `data/status.json`: 마지막으로 확인한 시각
+
+```json
+{ "checkedAt": "2026-12-09T06:56:18+09:00" }
+```
+
+`update`·`collect`·`summarize`·`details` 실행이 끝날 때마다 새로 씁니다(`backend/store.py`의 `save_status`). 사이트 머리말의 **확인** 시각입니다. 같은 자리의 **갱신** 시각은 `manifest.json`의 `generatedAt`인데, 이 값은 카드가 바뀔 때만 새로 써서(`generatedAt`만 바뀌는 커밋을 막기 위해) 새 기사가 없으면 며칠이고 그대로입니다. 두 값을 나눠 둔 이유는 "새 기사가 없었다"와 "실행이 안 돌았다"를 화면에서 가르기 위해서입니다.
+
 ## `data/manifest.json`과 `data/feed/<연도>.json`: 사이트가 읽는 목록
 
 기사가 쌓여도 첫 화면이 가볍도록 두 가지로 나눕니다(2026-10-19).

@@ -207,6 +207,16 @@ def validate() -> list[str]:
         if not re.fullmatch(r"\d-\d{1,2}", u["code"]):
             problems.append(f"units.json: 단원 코드 형식 {u['code']}")
 
+    if config.STATUS.exists():
+        try:
+            checked = json.loads(config.STATUS.read_text(encoding="utf-8")).get("checkedAt")
+        except json.JSONDecodeError as exc:
+            checked = None
+            problems.append(f"status.json: JSON 오류 {exc}")
+        else:
+            if not (isinstance(checked, str) and _is_iso_datetime(checked)):
+                problems.append("status.json: checkedAt이 시간대가 있는 ISO 시각이 아님")
+
     urls: dict[str, str] = {}
     ids = set()
     if config.NEWS_DIR.exists():
