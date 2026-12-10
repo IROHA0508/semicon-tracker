@@ -1,5 +1,5 @@
 {
-  "startedAt": "2026-12-10T09:53:40+09:00",
+  "startedAt": "2026-12-11T01:11:10+09:00",
   "dryRun": false,
   "startDate": "2026-01-01",
   "sources": {
@@ -15,7 +15,7 @@
     "sk-tech": {
       "pages": 1,
       "items": 10,
-      "new": 1,
+      "new": 0,
       "skippedByCategory": 0,
       "older": 0,
       "stoppedBy": "reached known articles",
@@ -41,59 +41,40 @@
     }
   },
   "errors": {},
-  "added": [
-    {
-      "id": "skhynix-tech-note-series-ep4",
-      "date": "2026-12-10",
-      "source": "sk-tech",
-      "title": "[Tech Note] Powering real-time decisions in robots: memory for the era of physical AI"
-    }
-  ],
-  "queueSize": 1,
+  "added": [],
+  "queueSize": 0,
   "backfillDone": {
     "sk-fact": true,
     "sk-tech": true,
     "sk-press": true,
     "samsung-newsroom": true
   },
-  "finishedAt": "2026-12-10T09:53:45+09:00",
+  "finishedAt": "2026-12-11T01:11:15+09:00",
   "summary": {
-    "startedAt": "2026-12-10T09:53:45+09:00",
-    "backend": "cli",
+    "startedAt": "2026-12-11T01:11:15+09:00",
+    "backend": null,
     "model": "claude-sonnet-5-5",
     "limit": 10,
-    "summarized": [
-      {
-        "id": "skhynix-tech-note-series-ep4",
-        "title": "버지니아대 교수진이 짚은 피지컬 AI 시대의 로봇용 메모리 구성"
-      }
-    ],
+    "summarized": [],
     "failed": {},
     "gaveUp": [],
     "authError": false,
     "limitHit": false,
-    "stoppedBy": "queue done",
-    "queueLeft": 0,
-    "finishedAt": "2026-12-10T09:53:51+09:00"
+    "stoppedBy": "nothing to do",
+    "queueLeft": 0
   },
   "details": {
     "limit": 10,
-    "detailed": [
-      {
-        "id": "skhynix-tech-note-series-ep4",
-        "title": "버지니아대 교수진이 짚은 피지컬 AI 시대의 로봇용 메모리 구성",
-        "figure": false
-      }
-    ],
+    "detailed": [],
     "failed": {},
     "gaveUp": [],
     "authError": false,
     "limitHit": false,
-    "stoppedBy": "all done",
+    "stoppedBy": "nothing to do",
     "left": 0
   },
   "manifest": {
     "count": 173,
-    "changed": true
+    "changed": false
   }
 }
