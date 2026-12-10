@@ -1958,6 +1958,16 @@
       "status": "summarized",
       "title": "[Tech Note] Why does AI still have to wait with tens of thousands of GPUs? How silicon photonics and CPO are building the ‘highways of light’"
     },
+    "https://news.skhynix.com/en/tech-note-series-ep4": {
+      "checkedAt": "2026-12-10",
+      "date": "2026-12-10",
+      "id": "skhynix-tech-note-series-ep4",
+      "sources": [
+        "sk-tech"
+      ],
+      "status": "summarized",
+      "title": "[Tech Note] Powering real-time decisions in robots: memory for the era of physical AI"
+    },
     "https://news.skhynix.com/en/tsmc-oip-conference-2026": {
       "checkedAt": "2026-10-07",
       "date": "2026-09-28",

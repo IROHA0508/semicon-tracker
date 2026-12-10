@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-01T15:44:51+09:00",
-  "count": 172,
+  "generatedAt": "2026-12-10T09:54:34+09:00",
+  "count": 173,
   "tagsVersion": "2026-10-06",
   "unitsVersion": "2026-10-13",
   "kinds": {
@@ -65,10 +65,28 @@
     {
       "year": "2026",
       "file": "feed/2026.json",
-      "count": 172
+      "count": 173
     }
   ],
   "index": [
+    {
+      "id": "skhynix-tech-note-series-ep4",
+      "date": "2026-12-10",
+      "published": "2026-12-10T09:00:57+09:00",
+      "company": "skhynix",
+      "source": "sk-tech",
+      "kind": "tech",
+      "tags": [
+        "온디바이스 AI",
+        "LPDDR",
+        "HBM"
+      ],
+      "relatedUnits": [
+        "4-7",
+        "2-10"
+      ],
+      "detail": true
+    },
     {
       "id": "samsung-14435fef8d",
       "date": "2026-12-01",
