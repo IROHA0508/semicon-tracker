@@ -1,7 +1,39 @@
 {
   "year": "2026",
-  "count": 173,
+  "count": 174,
   "items": [
+    {
+      "id": "skhynix-gsa-awards-2026-winner",
+      "company": "skhynix",
+      "source": "sk-press",
+      "channel": "PRESS",
+      "kind": "press",
+      "lang": "en",
+      "title": "SK하이닉스, GSA 어워드 아시아태평양 우수 반도체 기업상 2년 연속 수상",
+      "originalTitle": "SK hynix Wins Major Honor at GSA Awards for Second Consecutive Year",
+      "url": "https://news.skhynix.com/en/gsa-awards-2026-winner/",
+      "published": "2026-12-13T08:30:00+09:00",
+      "date": "2026-12-13",
+      "summary": [
+        "SK하이닉스가 12월 10일(현지 시간) 미국 캘리포니아주 산타클라라에서 열린 GSA 어워드 2026에서 아시아태평양 우수 반도체 기업상을 받았다고 밝혔습니다.",
+        "작년에 이어 2년 연속 수상이며 회사는 올해 3분기 매출 104조 6155억 원, 영업이익 83조 3338억 원(영업이익률 80%)으로 분기 매출 100조 원을 처음 넘겼다고 밝혔습니다."
+      ],
+      "interview": "HBM에서 쌓은 기술 리더십을 SOCAMM2, 서버 D램, eSSD 등 AI 메모리 전반으로 넓힌 점이 시장에서 인정받았다는 사례로 쓸 수 있습니다.",
+      "tags": [
+        "HBM",
+        "실적",
+        "팹 투자"
+      ],
+      "companies": [
+        "SK하이닉스",
+        "샌디스크"
+      ],
+      "alsoIn": [],
+      "relatedUnits": [
+        "0-2",
+        "4-5"
+      ]
+    },
     {
       "id": "skhynix-tech-note-series-ep4",
       "company": "skhynix",

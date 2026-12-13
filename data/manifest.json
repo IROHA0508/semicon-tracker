@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-10T09:54:34+09:00",
-  "count": 173,
+  "generatedAt": "2026-12-13T11:00:07+09:00",
+  "count": 174,
   "tagsVersion": "2026-10-06",
   "unitsVersion": "2026-10-13",
   "kinds": {
@@ -65,10 +65,28 @@
     {
       "year": "2026",
       "file": "feed/2026.json",
-      "count": 173
+      "count": 174
     }
   ],
   "index": [
+    {
+      "id": "skhynix-gsa-awards-2026-winner",
+      "date": "2026-12-13",
+      "published": "2026-12-13T08:30:00+09:00",
+      "company": "skhynix",
+      "source": "sk-press",
+      "kind": "press",
+      "tags": [
+        "HBM",
+        "실적",
+        "팹 투자"
+      ],
+      "relatedUnits": [
+        "0-2",
+        "4-5"
+      ],
+      "detail": true
+    },
     {
       "id": "skhynix-tech-note-series-ep4",
       "date": "2026-12-10",
