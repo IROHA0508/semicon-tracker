@@ -1,5 +1,5 @@
 {
-  "startedAt": "2026-12-14T01:11:16+09:00",
+  "startedAt": "2026-12-14T10:53:43+09:00",
   "dryRun": false,
   "startDate": "2026-01-01",
   "sources": {
@@ -49,9 +49,9 @@
     "sk-press": true,
     "samsung-newsroom": true
   },
-  "finishedAt": "2026-12-14T01:11:31+09:00",
+  "finishedAt": "2026-12-14T10:53:51+09:00",
   "summary": {
-    "startedAt": "2026-12-14T01:11:31+09:00",
+    "startedAt": "2026-12-14T10:53:51+09:00",
     "backend": null,
     "model": "claude-sonnet-5-5",
     "limit": 10,
