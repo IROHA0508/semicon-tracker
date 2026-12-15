@@ -1,0 +1,264 @@
+{
+  "id": "skhynix-keynote-speech-in-iedm-2026",
+  "level": "mid",
+  "translated": true,
+  "basis": "원문(영어)을 한국어로 옮겨 요약했습니다. 원문 그림은 원문 서버에서 그대로 불러옵니다.",
+  "lead": "SK하이닉스 뉴스룸이 IEDM 2026 기조연설과 SK하이닉스 발표 논문을 정리한 기술 해설 글입니다. 디바이스기술솔루션 담당 손윤익(Yunik Son) 부사장이 전체 기조연설자 3명 중 한 명으로 선정되어 주변회로 혁신과 DTCO, STCO를 바탕으로 한 통합 AI 메모리 플랫폼을 제안했습니다. SK하이닉스는 기조연설을 포함해 논문 12편을 발표하며 DTCO로 메모리 입출력 속도가 최대 15% 높아지고 DTCO 작업 시간이 약 35% 줄었다고 밝혔습니다. 글은 논문 소개와 연설 내용을 함께 다루고 업계 경쟁 축이 '용량과 비용'에서 '플랫폼과 솔루션'으로 옮겨 간다는 전망으로 끝납니다.",
+  "keyPoints": [
+    "손윤익 부사장은 IEDM 2026 전체 기조연설자 3명 중 한 명으로 나서 웨이퍼 본딩 기반 주변회로 혁신과 DTCO를 두 축으로 하는 AI 메모리 혁신 전략을 발표했습니다.",
+    "DTCO를 적용한 메모리는 트랜지스터만 개선했을 때보다 데이터 전송 속도가 약 15% 높고 AI를 워크플로에 넣으면 소요 시간이 약 35% 줄어듭니다.",
+    "SK하이닉스는 공통 셀 구조에 용도별 주변회로 웨이퍼를 결합하는 통합 AI 메모리 플랫폼과 STCO를 제안하며 경쟁 축이 플랫폼과 솔루션으로 옮겨 갈 것으로 내다봤습니다."
+  ],
+  "blocks": [
+    {
+      "t": "h",
+      "text": "AI 성능을 좌우하는 메모리와 기조연설"
+    },
+    {
+      "t": "p",
+      "text": "AI 시스템 성능은 연산 능력만으로 정해지지 않습니다. AI 모델이 처리하는 데이터가 계속 늘면서 메모리가 데이터를 얼마나 빠르고 효율적으로 전달하느냐가 전체 성능을 결정하는 주요 요인이 되었습니다."
+    },
+    {
+      "t": "p",
+      "text": "이런 배경에서 SK하이닉스의 손윤익 부사장(디바이스기술솔루션 담당)이 반도체 소자 분야의 세계적 학회인 2026 IEDM(International Electron Devices Meeting)의 전체 기조연설자로 선정되었습니다. IEDM 기조연설은 반도체 산업의 큰 변화와 방향을 다루며 올해는 3명이 뽑혔습니다. 손 부사장은 인텔 파운드리와 STMicroelectronics의 기술 임원들과 함께 무대에 올라 주변회로 혁신과 메모리 특화 설계 방법론으로 AI 메모리를 발전시키는 전략을 소개했습니다."
+    },
+    {
+      "t": "img",
+      "src": "https://d18r0a86za96sg.cloudfront.net/wp-content/uploads/2026/12/15111248/%E2%80%98Memory-performance-is-AI-performance-SK-hynix-presents-vision-for-integrated-AI-memory-platform-in-IEDM-2026-plenary-keynote_01_event_photo_2026.png",
+      "caption": "원문 그림 1",
+      "credit": "SK하이닉스 뉴스룸"
+    },
+    {
+      "t": "h",
+      "text": "기조연설에서 기술 세션까지, 12편의 논문"
+    },
+    {
+      "t": "p",
+      "text": "IEDM 2026은 12월 12일부터 16일까지(현지 시간) 샌프란시스코 힐튼 유니언스퀘어에서 열립니다. 주제는 'Devices at the Heart of the Intelligence Revolution'이며 40개가 넘는 세션에서 220편 넘는 논문이 발표됩니다. SK하이닉스, 인텔, AMD, 구글, 퀄컴, TSMC, STMicroelectronics 등 AI 생태계 주요 기업이 참여합니다."
+    },
+    {
+      "t": "img",
+      "src": "https://d18r0a86za96sg.cloudfront.net/wp-content/uploads/2026/12/15111218/%E2%80%98Memory-performance-is-AI-performance-SK-hynix-presents-vision-for-integrated-AI-memory-platform-in-IEDM-2026-plenary-keynote_02_event_photo_2026.png",
+      "caption": "원문 그림 2",
+      "credit": "SK하이닉스 뉴스룸"
+    },
+    {
+      "t": "p",
+      "text": "SK하이닉스는 기조연설과 쇼트코스, 기술 세션을 합쳐 논문 12편을 발표합니다. 손 부사장의 기조연설 제목은 'Driving AI Memory Innovation: From Device Technology to AI Memory Platform'입니다. 연설에서는 웨이퍼 본딩 기반 주변회로 혁신과 DTCO(설계·기술 동시 최적화)를 두 축으로 한 통합 AI 메모리 플랫폼을 소개했습니다. 시스템과 고객 요구까지 함께 고려하는 STCO(시스템·기술 동시 최적화)도 메모리 개발의 다음 단계로 제시했습니다."
+    },
+    {
+      "t": "img",
+      "src": "https://d18r0a86za96sg.cloudfront.net/wp-content/uploads/2026/12/15111222/%E2%80%98Memory-performance-is-AI-performance-SK-hynix-presents-vision-for-integrated-AI-memory-platform-in-IEDM-2026-plenary-keynote_03_event_photo_2026.png",
+      "caption": "원문 그림 3",
+      "credit": "SK하이닉스 뉴스룸"
+    },
+    {
+      "t": "img",
+      "src": "https://d18r0a86za96sg.cloudfront.net/wp-content/uploads/2026/12/15111235/%E2%80%98Memory-performance-is-AI-performance-SK-hynix-presents-vision-for-integrated-AI-memory-platform-in-IEDM-2026-plenary-keynote_06_event_photo_2026.png",
+      "caption": "원문 그림 4",
+      "credit": "SK하이닉스 뉴스룸"
+    },
+    {
+      "t": "img",
+      "src": "https://d18r0a86za96sg.cloudfront.net/wp-content/uploads/2026/12/15111226/%E2%80%98Memory-performance-is-AI-performance-SK-hynix-presents-vision-for-integrated-AI-memory-platform-in-IEDM-2026-plenary-keynote_04_event_photo_2026.png",
+      "caption": "원문 그림 5",
+      "credit": "SK하이닉스 뉴스룸"
+    },
+    {
+      "t": "p",
+      "text": "기조연설 전날에는 HBM 첨단기술 담당 이현배 TL이 쇼트코스 'Powering Next-Generation AI and HPC with Advanced Memory Technologies'에서 논문 'HBM Design and Technology Challenges'를 발표했습니다. 기술 세션에서는 소자부터 시스템까지 10건의 발표가 이어집니다."
+    },
+    {
+      "t": "ul",
+      "items": [
+        "소자 기술: 박태형 TL의 'Chip-Level Demonstration of 176-Layer 4D Ferroelectric NAND', 김세연 부사장의 '4F² Vertical Gate Capacitor-less DRAM', 공동 연구를 한 텍사스대 댈러스 캠퍼스 이민종 연구자의 'Low-Voltage, High-Polarization HZO Film via UHEF Crystallization'",
+        "3D 낸드: 한병일 TL의 'MILC Channel Integration for High Current and Reliability in 3D NAND', Solidigm 아몰 조시의 'Innovations in Floating-Gate PLC NAND Flash', imec 산디프타 로이의 '40 nm Gate-Oxide FinFET for 3D-NAND Flash Memory'(SK하이닉스 공동 연구)",
+        "소자 모델링: 서울시립대 김기욱 연구자의 공동 연구 논문 'Monte Carlo-based Unified Ferroelectric Model for Fluorite & Wurtzite'",
+        "시스템과 패키징: 최해랑 팀장의 'Addressing the AI Memory Bottleneck with PIM/PNM-based Attention', 이재식 부사장의 'Thermal and Mechanical Challenges in Advanced Packaging for HBM', SK hynix US 쉬포카이 TL의 'STCO Platform for Next-Generation HBM on Server-scale LLM'"
+      ]
+    },
+    {
+      "t": "p",
+      "text": "마지막 논문은 STCO로 차세대 기술을 담은 HBM을 개발하고 LLM 성능을 높이는 과정을 다룹니다. 자세한 내용은 뉴스룸에서 따로 공유할 예정이라고 합니다."
+    },
+    {
+      "t": "img",
+      "src": "https://d18r0a86za96sg.cloudfront.net/wp-content/uploads/2026/12/08165107/%E2%80%98Memory-performance-is-AI-performance-SK-hynix-presents-vision-for-integrated-AI-memory-platform-in-IEDM-2026-plenary-keynote_01_ECT_info_2026.jpg",
+      "caption": "원문 그림 6",
+      "credit": "SK하이닉스 뉴스룸"
+    },
+    {
+      "t": "p",
+      "text": "뉴스룸은 12편이 미래 기술 전략을 하나의 흐름으로 보여 준다고 평가했습니다. 기조연설은 메모리 혁신의 방향이 소자 미세화에서 주변회로, 신소재, 패키징, 시스템 수준 최적화로 넓어진다고 제안합니다. 각 논문은 이 방향에 맞는 연구 결과를 내놓으며 특정 워크로드에 최적화된 AI 메모리 플랫폼 중심으로 메모리 개발을 다시 정의합니다. 커스텀 HBM, PIM, 3D D램, AI 시스템까지 이어지는 로드맵이라고 설명했습니다."
+    },
+    {
+      "t": "h",
+      "text": "혁신의 두 축 주변회로와 DTCO"
+    },
+    {
+      "t": "p",
+      "text": "손 부사장은 12월 14일(현지 시간) 연단에서 메모리 기술이 혁신하는 방식부터 바뀌어야 한다고 말을 열었습니다. 출발점은 주변회로입니다. 메모리 셀이 데이터를 저장한다면 주변회로는 그 데이터를 읽고 쓰고 제어하고 전달합니다. AI 시스템 안에서 데이터 이동이 늘면서 주변회로의 성능과 전력 효율이 제품 경쟁력을 좌우하는 요소가 되었습니다."
+    },
+    {
+      "t": "p",
+      "text": "손 부사장은 \"메모리는 높은 집적도, 비용 경쟁력, 여러 동작 전압, 신뢰성을 동시에 만족해야 하므로 로직 기술을 그대로 적용하는 것만으로는 부족합니다\"라고 설명했습니다. 그래서 메모리 요구에 맞춘 고성능 주변회로 트랜지스터와 이를 실제 제품에 구현할 설계 방법론, 두 축을 병행해 개발하고 있다고 했습니다."
+    },
+    {
+      "t": "img",
+      "src": "https://d18r0a86za96sg.cloudfront.net/wp-content/uploads/2026/12/08165108/%E2%80%98Memory-performance-is-AI-performance-SK-hynix-presents-vision-for-integrated-AI-memory-platform-in-IEDM-2026-plenary-keynote_02_ECT_info_2026.jpg",
+      "caption": "원문 그림 7",
+      "credit": "SK하이닉스 뉴스룸"
+    },
+    {
+      "t": "p",
+      "text": "첫 번째 축은 웨이퍼 본딩 기반 소자 혁신입니다. 메모리 셀과 주변회로를 같은 웨이퍼에 만들면 셀 제작에 필요한 고온 공정에 주변회로가 노출되어 쓸 수 있는 공정 기술이 제한됩니다. 둘을 서로 다른 웨이퍼에서 만든 뒤 웨이퍼 본딩으로 합치면 셀은 집적도와 비용, 주변회로는 성능과 전력 효율에 맞춰 따로 최적화할 수 있습니다."
+    },
+    {
+      "t": "p",
+      "text": "손 부사장에 따르면 이 기술은 이미 D램과 낸드 모두에 구현되었습니다. D램에서는 수직 게이트 D램(VG DRAM)에 주변회로를 결합한 POC(peri-on-cell) 구조로, 낸드에서는 4D 낸드의 PUC(peri-under-cell) 구조에 웨이퍼 본딩을 넣는 방식으로 구현했습니다."
+    },
+    {
+      "t": "img",
+      "src": "https://d18r0a86za96sg.cloudfront.net/wp-content/uploads/2026/12/08165110/%E2%80%98Memory-performance-is-AI-performance-SK-hynix-presents-vision-for-integrated-AI-memory-platform-in-IEDM-2026-plenary-keynote_03_ECT_info_2026.jpg",
+      "caption": "원문 그림 8",
+      "credit": "SK하이닉스 뉴스룸"
+    },
+    {
+      "t": "p",
+      "text": "공정 제약에서 벗어난 주변회로에는 RMG(replacement metal gate)와 FinFET 같은 고성능 로직 파생 기술을 쓸 여지가 있습니다. 다만 메모리는 제한된 면적에 많은 회로를 집적하면서 서로 다른 전압에서 동작하는 트랜지스터의 신뢰성도 확보해야 합니다. 손 부사장은 \"로직 기술은 메모리의 특수한 요구에 맞게 다시 설계해야 합니다\"라며 성능, 전력, 면적, 신뢰성을 함께 고려한 최적의 소자 플랫폼을 세우는 일이 중요하다고 덧붙였습니다."
+    },
+    {
+      "t": "img",
+      "src": "https://d18r0a86za96sg.cloudfront.net/wp-content/uploads/2026/12/10133549/%E2%80%98Memory-performance-is-AI-performance-SK-hynix-presents-vision-for-integrated-AI-memory-platform-in-IEDM-2026-plenary-keynote_04-re_ECT_info_2026.jpg",
+      "caption": "원문 그림 9",
+      "credit": "SK하이닉스 뉴스룸"
+    },
+    {
+      "t": "p",
+      "text": "두 번째 축은 DTCO입니다. 소자, 공정 기술, 설계를 따로 최적화하지 않고 제품의 성능 목표에 맞춰 함께 최적화하는 방식입니다. 트랜지스터가 빨라져도 제품 속도가 같은 비율로 오르지는 않습니다. 손 부사장은 \"좋은 엔진 하나가 최고의 자동차를 만들지 않듯이 개별 기술의 성능을 극대화하기보다 회로 구조, 배선 저항, 기생 효과까지 고려해 제품 전체의 최적점을 찾는 것이 관건입니다\"라고 말했습니다."
+    },
+    {
+      "t": "table",
+      "head": [
+        "항목",
+        "효과"
+      ],
+      "rows": [
+        [
+          "DTCO로 최적화한 메모리",
+          "트랜지스터만 개선했을 때보다 데이터 전송 속도가 약 15% 높음"
+        ],
+        [
+          "워크플로에 AI 적용",
+          "소요 시간 약 35% 감소"
+        ]
+      ]
+    },
+    {
+      "t": "p",
+      "text": "손 부사장은 DTCO가 완전히 새로운 소자 공정을 도입하지 않아도 기존 기술 플랫폼의 잠재력을 더 끌어낼 여지가 있다고 강조했습니다."
+    },
+    {
+      "t": "h",
+      "text": "STCO로 향하는 통합 AI 메모리 플랫폼"
+    },
+    {
+      "t": "p",
+      "text": "손 부사장은 주변회로와 설계 방법론의 혁신을 바탕으로 통합 AI 메모리 플랫폼을 제안했습니다. 공통 메모리 셀 구조에 용도별 주변회로 웨이퍼를 결합해 고객과 워크로드마다 최적화된 메모리 솔루션을 만드는 구상입니다."
+    },
+    {
+      "t": "img",
+      "src": "https://d18r0a86za96sg.cloudfront.net/wp-content/uploads/2026/12/08165114/%E2%80%98Memory-performance-is-AI-performance-SK-hynix-presents-vision-for-integrated-AI-memory-platform-in-IEDM-2026-plenary-keynote_05_ECT_info_2026.jpg",
+      "caption": "원문 그림 10",
+      "credit": "SK하이닉스 뉴스룸"
+    },
+    {
+      "t": "p",
+      "text": "대역폭, 전력 효율, 지연 시간, 열 요구 조건은 학습, 추론, 데이터센터, 온디바이스 같은 용도와 환경에 따라 다릅니다. 통합 플랫폼에서는 같은 셀로 서로 다른 주변회로 성능과 설계 구조를 지원하기 때문에 최고 성능용이나 효율용 제품을 만들 수도 있습니다."
+    },
+    {
+      "t": "p",
+      "text": "다음 단계는 DTCO의 범위를 칩 너머 패키지와 시스템까지 넓히는 STCO입니다. 패키징, 열 관리, 시스템 아키텍처, AI 워크로드를 함께 최적화합니다. 칩 성능이 좋아져도 시스템이 그 성능을 다 쓰지 못하거나 전력 소모와 발열이 늘면 가치는 제한됩니다. 그래서 개발 초기부터 시스템 요구를 고려해야 합니다. 손 부사장은 \"어떤 소자를 만들 것인가를 묻던 기술 개발의 출발점이 고객의 시스템에 어떤 가치를 줄 수 있는가를 묻는 쪽으로 바뀌고 있습니다\"라고 설명했습니다."
+    },
+    {
+      "t": "h",
+      "text": "중장기 전략 용량과 비용에서 플랫폼과 솔루션으로"
+    },
+    {
+      "t": "img",
+      "src": "https://d18r0a86za96sg.cloudfront.net/wp-content/uploads/2026/12/15111231/%E2%80%98Memory-performance-is-AI-performance-SK-hynix-presents-vision-for-integrated-AI-memory-platform-in-IEDM-2026-plenary-keynote_05_event_photo_2026.png",
+      "caption": "원문 그림 11",
+      "credit": "SK하이닉스 뉴스룸"
+    },
+    {
+      "t": "p",
+      "text": "통합 AI 메모리 플랫폼 시대가 열리면 업계 경쟁은 용량과 비용에서 플랫폼과 솔루션으로 옮겨 갈 것으로 예상됩니다. 손 부사장은 \"메모리 집적도와 비트당 비용 경쟁력은 계속 중요합니다. 다만 AI 시대의 새로운 가치는 메모리가 얼마나 빠르고 효율적으로 데이터를 공급해 시스템의 잠재력을 끌어내느냐에서 나옵니다\"라고 말했습니다. 이 경쟁력을 위해 우선 투자할 영역으로 세 가지를 꼽았습니다."
+    },
+    {
+      "t": "ul",
+      "items": [
+        "메모리 특화 소자와 3D 집적 기술",
+        "소자와 시스템을 잇는 모델링, AI를 활용한 DTCO·STCO 역량",
+        "개발 초기부터 고객 시스템 요구를 반영하는 공동 설계 역량"
+      ]
+    },
+    {
+      "t": "p",
+      "text": "중장기 방향으로는 모든 고객에게 같은 메모리를 공급하지 않고 고객과 시스템 요구에 맞춘 솔루션을 제공하는 역량을 키워야 한다고 밝혔습니다. 개별 기술의 진보를 고객이 시스템 수준에서 체감하는 성능 향상으로 바꾸는 통합 기술 플랫폼도 필요합니다. 협업 문화도 강조했습니다. \"각 분야의 전문성을 강화하는 동시에 다른 분야 전문가들이 공동 목표를 향해 함께 일할 수 있는 환경이 필요합니다. 서로의 기술을 이해하고 필요하면 기존 방식에 도전하며 더 나은 해법을 함께 찾는 문화가 있어야 합니다.\""
+    },
+    {
+      "t": "p",
+      "text": "손 부사장은 마무리하며 기술 개발의 기준이 \"소자를 얼마나 작게 만들 수 있는가\"에서 \"우리 기술이 AI 산업에 어떤 새로운 가치를 만들 수 있는가\"로 옮겨 가야 한다고 말했습니다. \"우리는 메모리가 AI 시스템 전반의 혁신을 이끄는 전략적 토대가 되는 미래를 그리고 있습니다.\""
+    }
+  ],
+  "terms": [
+    [
+      "IEDM",
+      "반도체·전자 소자 기술, 설계, 제조, 물리, 모델링의 기술적 성과를 보고하는 국제 포럼입니다."
+    ],
+    [
+      "주변회로",
+      "메모리 셀 어레이 주위에서 데이터 읽기, 쓰기, 전달, 제어를 맡는 회로입니다."
+    ],
+    [
+      "웨이퍼 본딩",
+      "따로 만든 두 웨이퍼를 접합해 하나의 칩으로 통합하는 기술입니다."
+    ],
+    [
+      "POC·PUC",
+      "POC(peri-on-cell)는 주변회로를 셀 위에, PUC(peri-under-cell)는 셀 아래에 두는 구조입니다."
+    ],
+    [
+      "DTCO",
+      "소자, 공정 기술, 설계를 따로 최적화하지 않고 제품 성능 목표에 맞춰 함께 최적화하는 방식입니다."
+    ],
+    [
+      "STCO",
+      "칩 수준을 넘어 패키징과 시스템 전체까지 기술과 설계를 함께 최적화하는 방법론입니다."
+    ],
+    [
+      "FinFET",
+      "전류가 흐르는 채널이 핀 모양인 3차원 MOSFET으로 채널에 대한 게이트 제어력이 높습니다."
+    ],
+    [
+      "RMG",
+      "임시 더미 게이트로 공정을 진행한 뒤 금속 게이트로 교체해 트랜지스터 성능을 높이는 공정 기술입니다."
+    ]
+  ],
+  "studyUnits": [
+    "2-10",
+    "2-6",
+    "4-5",
+    "4-7"
+  ],
+  "generatedAt": "2026-12-15T16:39:08+09:00",
+  "model": "claude-sonnet-5-5",
+  "rules": "2026-10-19",
+  "checks": {
+    "style": [
+      "문체 수정: blocks.23.text",
+      "문체 수정: blocks.27.text",
+      "문체 수정: blocks.31.text"
+    ]
+  }
+}

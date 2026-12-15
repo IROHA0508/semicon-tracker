@@ -128,6 +128,16 @@
       "status": "summarized",
       "title": "[CES 2026 혁신상 수상작] 아이소셀 HP5: 더 많은 빛을 담은 0.5㎛픽셀 이미지 센서"
     },
+    "https://news.samsungsemiconductor.com/kr/ces-2027-혁신상-수상작-ufs-5-0-업계-최초-온디바이스-ai에-최적화": {
+      "checkedAt": "2026-12-15",
+      "date": "2026-12-15",
+      "id": "samsung-bf64434a70",
+      "sources": [
+        "samsung-newsroom"
+      ],
+      "status": "summarized",
+      "title": "[CES 2027 혁신상 수상작] UFS 5.0: 업계 최초 온디바이스 AI에 최적화된 차세대 스토리지 솔루션"
+    },
     "https://news.samsungsemiconductor.com/kr/data-movement-시대를-여는-차세대-메모리-zhbm": {
       "checkedAt": "2026-10-29",
       "date": "2026-10-29",
@@ -1617,6 +1627,16 @@
       ],
       "status": "summarized",
       "title": "SK hynix unveils ‘iHBM’ thermal solution to boost AI performance"
+    },
+    "https://news.skhynix.com/en/keynote-speech-in-iedm-2026": {
+      "checkedAt": "2026-12-15",
+      "date": "2026-12-15",
+      "id": "skhynix-keynote-speech-in-iedm-2026",
+      "sources": [
+        "sk-tech"
+      ],
+      "status": "summarized",
+      "title": "‘Memory performance is AI performance’: SK hynix presents vision for integrated AI memory platform in IEDM 2026 plenary keynote"
     },
     "https://news.skhynix.com/en/mass-production-socamm2-192gb": {
       "checkedAt": "2026-10-07",

@@ -1,0 +1,38 @@
+{
+  "id": "samsung-bf64434a70",
+  "company": "samsung",
+  "source": "samsung-newsroom",
+  "channel": "기술",
+  "kind": "tech",
+  "lang": "ko",
+  "title": "[CES 2027 혁신상 수상작] UFS 5.0: 업계 최초 온디바이스 AI에 최적화된 차세대 스토리지 솔루션",
+  "url": "https://news.samsungsemiconductor.com/kr/ces-2027-%ed%98%81%ec%8b%a0%ec%83%81-%ec%88%98%ec%83%81%ec%9e%91-ufs-5-0-%ec%97%85%ea%b3%84-%ec%b5%9c%ec%b4%88-%ec%98%a8%eb%94%94%eb%b0%94%ec%9d%b4%ec%8a%a4-ai%ec%97%90-%ec%b5%9c%ec%a0%81%ed%99%94/",
+  "published": "2026-12-15T11:20:23+09:00",
+  "date": "2026-12-15",
+  "summary": [
+    "삼성전자의 UFS 5.0이 CES 2027 혁신상 'Mobile Devices, Accessories & Apps' 부문을 수상했고 개발진 4명이 개발 과정과 핵심 기술을 설명했습니다.",
+    "UFS 4.1 대비 순차 읽기·쓰기 성능을 2배 이상 높여 최대 10.8 GB/s 순차 읽기와 9.5 GB/s 순차 쓰기를 구현했고 랜덤 읽기는 최대 3.4배, 전력 효율은 약 40% 개선했다고 밝혔습니다."
+  ],
+  "interview": "온디바이스 AI가 확산되면 스토리지도 모델 로딩 속도와 전력 효율을 좌우하는 경쟁 요소가 되며 PAM4 신호와 펌웨어 최적화처럼 하드웨어와 소프트웨어를 함께 다루는 역량이 필요하다는 점을 보여 줍니다.",
+  "tags": [
+    "온디바이스 AI",
+    "전력·냉각"
+  ],
+  "companies": [
+    "삼성전자"
+  ],
+  "categories": [
+    "기술",
+    "반도체+",
+    "AI",
+    "CES 2027",
+    "Storage",
+    "UFS 5.0",
+    "모바일"
+  ],
+  "alsoIn": [],
+  "summarizedAt": "2026-12-15T16:38:55+09:00",
+  "model": "claude-sonnet-5-5",
+  "rules": "2026-10-12",
+  "bodyVia": "feed"
+}

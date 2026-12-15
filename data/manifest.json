@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-13T11:00:07+09:00",
-  "count": 174,
+  "generatedAt": "2026-12-15T16:40:41+09:00",
+  "count": 176,
   "tagsVersion": "2026-10-06",
   "unitsVersion": "2026-10-13",
   "kinds": {
@@ -65,10 +65,45 @@
     {
       "year": "2026",
       "file": "feed/2026.json",
-      "count": 174
+      "count": 176
     }
   ],
   "index": [
+    {
+      "id": "skhynix-keynote-speech-in-iedm-2026",
+      "date": "2026-12-15",
+      "published": "2026-12-15T14:00:05+09:00",
+      "company": "skhynix",
+      "source": "sk-tech",
+      "kind": "tech",
+      "tags": [
+        "차세대 메모리",
+        "D램 미세화",
+        "AI 서버·데이터센터"
+      ],
+      "relatedUnits": [
+        "4-7",
+        "4-3"
+      ],
+      "detail": true
+    },
+    {
+      "id": "samsung-bf64434a70",
+      "date": "2026-12-15",
+      "published": "2026-12-15T11:20:23+09:00",
+      "company": "samsung",
+      "source": "samsung-newsroom",
+      "kind": "tech",
+      "tags": [
+        "온디바이스 AI",
+        "전력·냉각"
+      ],
+      "relatedUnits": [
+        "4-7",
+        "4-9"
+      ],
+      "detail": true
+    },
     {
       "id": "skhynix-gsa-awards-2026-winner",
       "date": "2026-12-13",
