@@ -1,7 +1,39 @@
 {
   "year": "2026",
-  "count": 176,
+  "count": 177,
   "items": [
+    {
+      "id": "skhynix-hbm-stco-in-iedm-2026",
+      "company": "skhynix",
+      "source": "sk-tech",
+      "channel": "TECH&AI",
+      "kind": "tech",
+      "lang": "en",
+      "title": "SK하이닉스, IEDM 2026서 AI 서비스별 최적 메모리 제시하는 HBM STCO 플랫폼 발표",
+      "originalTitle": "Different AI services require different ‘optimal memory’ solutions: SK hynix unveils next-generation HBM STCO platform linking devices to AI systems at IEDM 2026",
+      "url": "https://news.skhynix.com/en/hbm-stco-in-iedm-2026/",
+      "published": "2026-12-17T14:00:12+09:00",
+      "date": "2026-12-17",
+      "summary": [
+        "SK하이닉스가 조지아공대, UC 샌디에이고와 함께 차세대 HBM용 STCO 플랫폼 연구를 12월 15일(현지 시간) 샌프란시스코 IEDM 2026에서 발표했습니다.",
+        "16단 HBM에 AOS 3D DRAM과 AOS 3D FeRAM을 적용해 시뮬레이션한 결과, 응답 속도가 중요한 유료 서비스에는 AOS 3D DRAM이, 동시 이용자가 많은 무료 서비스에는 AOS 3D FeRAM이 유리했다고 밝혔습니다."
+      ],
+      "interview": "소자 특성을 서버 성능까지 이어서 평가하는 STCO는 메모리를 칩 사양이 아닌 AI 서비스 용도에 맞춰 설계해야 한다는 점을 보여 줍니다.",
+      "tags": [
+        "HBM",
+        "3D D램",
+        "차세대 메모리"
+      ],
+      "companies": [
+        "SK하이닉스",
+        "엔비디아"
+      ],
+      "alsoIn": [],
+      "relatedUnits": [
+        "4-5",
+        "4-3"
+      ]
+    },
     {
       "id": "skhynix-keynote-speech-in-iedm-2026",
       "company": "skhynix",

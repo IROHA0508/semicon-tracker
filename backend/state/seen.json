@@ -1588,6 +1588,16 @@
       "status": "summarized",
       "title": "SK hynix Unveils First HBF Standard Specifications with Sandisk, Presenting AI Memory Solutions at ‘FMS 2026’"
     },
+    "https://news.skhynix.com/en/hbm-stco-in-iedm-2026": {
+      "checkedAt": "2026-12-18",
+      "date": "2026-12-17",
+      "id": "skhynix-hbm-stco-in-iedm-2026",
+      "sources": [
+        "sk-tech"
+      ],
+      "status": "summarized",
+      "title": "Different AI services require different ‘optimal memory’ solutions: SK hynix unveils next-generation HBM STCO platform linking devices to AI systems at IEDM 2026"
+    },
     "https://news.skhynix.com/en/hbm-to-essd": {
       "checkedAt": "2026-10-07",
       "date": "2026-07-08",

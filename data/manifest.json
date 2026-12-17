@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-15T16:40:41+09:00",
-  "count": 176,
+  "generatedAt": "2026-12-18T01:12:15+09:00",
+  "count": 177,
   "tagsVersion": "2026-10-06",
   "unitsVersion": "2026-10-13",
   "kinds": {
@@ -65,10 +65,28 @@
     {
       "year": "2026",
       "file": "feed/2026.json",
-      "count": 176
+      "count": 177
     }
   ],
   "index": [
+    {
+      "id": "skhynix-hbm-stco-in-iedm-2026",
+      "date": "2026-12-17",
+      "published": "2026-12-17T14:00:12+09:00",
+      "company": "skhynix",
+      "source": "sk-tech",
+      "kind": "tech",
+      "tags": [
+        "HBM",
+        "3D D램",
+        "차세대 메모리"
+      ],
+      "relatedUnits": [
+        "4-5",
+        "4-3"
+      ],
+      "detail": true
+    },
     {
       "id": "skhynix-keynote-speech-in-iedm-2026",
       "date": "2026-12-15",
