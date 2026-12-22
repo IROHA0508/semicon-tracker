@@ -128,6 +128,16 @@
       "status": "summarized",
       "title": "[CES 2026 혁신상 수상작] 아이소셀 HP5: 더 많은 빛을 담은 0.5㎛픽셀 이미지 센서"
     },
+    "https://news.samsungsemiconductor.com/kr/ces-2027-혁신상-수상작-lpddr5x-socamm2-저전력-모바일-메모리-기반-컴": {
+      "checkedAt": "2026-12-23",
+      "date": "2026-12-22",
+      "id": "samsung-4a8fd3382b",
+      "sources": [
+        "samsung-newsroom"
+      ],
+      "status": "summarized",
+      "title": "[CES 2027 혁신상 수상작] LPDDR5X SOCAMM2: 저전력 모바일 메모리 기반 컴팩트 AI 서버용 모듈"
+    },
     "https://news.samsungsemiconductor.com/kr/ces-2027-혁신상-수상작-ufs-5-0-업계-최초-온디바이스-ai에-최적화": {
       "checkedAt": "2026-12-15",
       "date": "2026-12-15",
@@ -637,6 +647,16 @@
       ],
       "status": "summarized",
       "title": "삼성전자, DS부문 ‘2026년 상생협력 DAY’ 개최"
+    },
+    "https://news.samsungsemiconductor.com/kr/삼성전자-ds온-마음-시네마-개최-반도체-상주-협력": {
+      "checkedAt": "2026-12-23",
+      "date": "2026-12-22",
+      "reason": "category",
+      "sources": [
+        "samsung-newsroom"
+      ],
+      "status": "skipped",
+      "title": "삼성전자 ‘DS온 마음 시네마’ 개최, 반도체 상주 협력사 임직원 가족 6만 명에 영화 선물"
     },
     "https://news.samsungsemiconductor.com/kr/삼성전자-fms-2026서-차세대-3d-메모리-비전-제시": {
       "checkedAt": "2026-10-07",
