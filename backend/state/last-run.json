@@ -1,5 +1,5 @@
 {
-  "startedAt": "2026-12-23T02:32:58+09:00",
+  "startedAt": "2026-12-24T02:14:44+09:00",
   "dryRun": false,
   "startDate": "2026-01-01",
   "sources": {
@@ -33,67 +33,48 @@
     "samsung-newsroom": {
       "pages": 1,
       "items": 20,
-      "new": 1,
-      "skippedByCategory": 1,
+      "new": 0,
+      "skippedByCategory": 0,
       "older": 0,
       "stoppedBy": "reached known articles",
       "error": null
     }
   },
   "errors": {},
-  "added": [
-    {
-      "id": "samsung-4a8fd3382b",
-      "date": "2026-12-22",
-      "source": "samsung-newsroom",
-      "title": "[CES 2027 혁신상 수상작] LPDDR5X SOCAMM2: 저전력 모바일 메모리 기반 컴팩트 AI 서버용 모듈"
-    }
-  ],
-  "queueSize": 1,
+  "added": [],
+  "queueSize": 0,
   "backfillDone": {
     "sk-fact": true,
     "sk-tech": true,
     "sk-press": true,
     "samsung-newsroom": true
   },
-  "finishedAt": "2026-12-23T02:33:02+09:00",
+  "finishedAt": "2026-12-24T02:14:49+09:00",
   "summary": {
-    "startedAt": "2026-12-23T02:33:02+09:00",
-    "backend": "cli",
+    "startedAt": "2026-12-24T02:14:49+09:00",
+    "backend": null,
     "model": "claude-sonnet-5-5",
     "limit": 10,
-    "summarized": [
-      {
-        "id": "samsung-4a8fd3382b",
-        "title": "[CES 2027 혁신상 수상작] LPDDR5X SOCAMM2: 저전력 모바일 메모리 기반 컴팩트 AI 서버용 모듈"
-      }
-    ],
+    "summarized": [],
     "failed": {},
     "gaveUp": [],
     "authError": false,
     "limitHit": false,
-    "stoppedBy": "queue done",
-    "queueLeft": 0,
-    "finishedAt": "2026-12-23T02:33:08+09:00"
+    "stoppedBy": "nothing to do",
+    "queueLeft": 0
   },
   "details": {
     "limit": 10,
-    "detailed": [
-      {
-        "id": "samsung-4a8fd3382b",
-        "title": "[CES 2027 혁신상 수상작] LPDDR5X SOCAMM2: 저전력 모바일 메모리 기반 컴팩트 AI 서버용 모듈",
-        "figure": false
-      }
-    ],
+    "detailed": [],
     "failed": {},
     "gaveUp": [],
     "authError": false,
     "limitHit": false,
-    "stoppedBy": "all done",
+    "stoppedBy": "nothing to do",
     "left": 0
   },
   "manifest": {
     "count": 178,
-    "changed": true
+    "changed": false
   }
 }
