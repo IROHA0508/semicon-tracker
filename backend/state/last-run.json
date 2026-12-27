@@ -1,5 +1,5 @@
 {
-  "startedAt": "2026-12-27T01:20:07+09:00",
+  "startedAt": "2026-12-28T01:11:23+09:00",
   "dryRun": false,
   "startDate": "2026-01-01",
   "sources": {
@@ -24,7 +24,7 @@
     "sk-press": {
       "pages": 1,
       "items": 10,
-      "new": 0,
+      "new": 1,
       "skippedByCategory": 0,
       "older": 0,
       "stoppedBy": "reached known articles",
@@ -41,40 +41,59 @@
     }
   },
   "errors": {},
-  "added": [],
-  "queueSize": 0,
+  "added": [
+    {
+      "id": "skhynix-mass-production-hbm4e",
+      "date": "2026-12-27",
+      "source": "sk-press",
+      "title": "SK hynix Completes Development and Begins Mass Production of ‘HBM4E’"
+    }
+  ],
+  "queueSize": 1,
   "backfillDone": {
     "sk-fact": true,
     "sk-tech": true,
     "sk-press": true,
     "samsung-newsroom": true
   },
-  "finishedAt": "2026-12-27T01:20:09+09:00",
+  "finishedAt": "2026-12-28T01:11:28+09:00",
   "summary": {
-    "startedAt": "2026-12-27T01:20:09+09:00",
-    "backend": null,
+    "startedAt": "2026-12-28T01:11:28+09:00",
+    "backend": "cli",
     "model": "claude-sonnet-5-5",
     "limit": 10,
-    "summarized": [],
+    "summarized": [
+      {
+        "id": "skhynix-mass-production-hbm4e",
+        "title": "SK하이닉스, HBM4E 개발 완료하고 8단 제품 양산 시작"
+      }
+    ],
     "failed": {},
     "gaveUp": [],
     "authError": false,
     "limitHit": false,
-    "stoppedBy": "nothing to do",
-    "queueLeft": 0
+    "stoppedBy": "queue done",
+    "queueLeft": 0,
+    "finishedAt": "2026-12-28T01:11:33+09:00"
   },
   "details": {
     "limit": 10,
-    "detailed": [],
+    "detailed": [
+      {
+        "id": "skhynix-mass-production-hbm4e",
+        "title": "SK하이닉스, HBM4E 개발 완료하고 8단 제품 양산 시작",
+        "figure": false
+      }
+    ],
     "failed": {},
     "gaveUp": [],
     "authError": false,
     "limitHit": false,
-    "stoppedBy": "nothing to do",
+    "stoppedBy": "all done",
     "left": 0
   },
   "manifest": {
-    "count": 178,
-    "changed": false
+    "count": 179,
+    "changed": true
   }
 }

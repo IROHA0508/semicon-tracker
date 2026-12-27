@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-23T02:33:35+09:00",
-  "count": 178,
+  "generatedAt": "2026-12-28T01:11:50+09:00",
+  "count": 179,
   "tagsVersion": "2026-10-06",
   "unitsVersion": "2026-10-13",
   "kinds": {
@@ -65,10 +65,28 @@
     {
       "year": "2026",
       "file": "feed/2026.json",
-      "count": 178
+      "count": 179
     }
   ],
   "index": [
+    {
+      "id": "skhynix-mass-production-hbm4e",
+      "date": "2026-12-27",
+      "published": "2026-12-27T08:30:44+09:00",
+      "company": "skhynix",
+      "source": "sk-press",
+      "kind": "press",
+      "tags": [
+        "HBM",
+        "HBM 적층(TSV·MR-MUF)",
+        "D램 미세화"
+      ],
+      "relatedUnits": [
+        "4-5",
+        "2-7"
+      ],
+      "detail": true
+    },
     {
       "id": "samsung-4a8fd3382b",
       "date": "2026-12-22",

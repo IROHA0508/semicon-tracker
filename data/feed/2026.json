@@ -1,7 +1,38 @@
 {
   "year": "2026",
-  "count": 178,
+  "count": 179,
   "items": [
+    {
+      "id": "skhynix-mass-production-hbm4e",
+      "company": "skhynix",
+      "source": "sk-press",
+      "channel": "PRESS",
+      "kind": "press",
+      "lang": "en",
+      "title": "SK하이닉스, HBM4E 개발 완료하고 8단 제품 양산 시작",
+      "originalTitle": "SK hynix Completes Development and Begins Mass Production of ‘HBM4E’",
+      "url": "https://news.skhynix.com/en/mass-production-hbm4e/",
+      "published": "2026-12-27T08:30:44+09:00",
+      "date": "2026-12-27",
+      "summary": [
+        "SK하이닉스는 AI용 차세대 초고성능 D램 HBM4E의 개발을 마치고 양산을 시작했다고 발표했습니다.",
+        "양산 제품은 32Gb D램 8개를 쌓은 8단 32GB이며 핀당 16Gbps 넘는 속도와 20% 넘는 전력 효율 개선을 내세웠습니다."
+      ],
+      "interview": "고객 수요가 8단 제품으로 옮겨 가는 흐름에 맞춰 양산 일정을 앞당긴 사례로, 메모리 업체에 로드맵 대응력이 중요하다는 점을 보여 줍니다.",
+      "tags": [
+        "HBM",
+        "HBM 적층(TSV·MR-MUF)",
+        "D램 미세화"
+      ],
+      "companies": [
+        "SK하이닉스"
+      ],
+      "alsoIn": [],
+      "relatedUnits": [
+        "4-5",
+        "2-7"
+      ]
+    },
     {
       "id": "samsung-4a8fd3382b",
       "company": "samsung",
